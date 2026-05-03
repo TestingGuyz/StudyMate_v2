@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Doubt Capture - StudyFlow</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#85f8c4",
+                    "surface-container": "#e7eefe",
+                    "outline-variant": "#c8c5d0",
+                    "background": "#f9f9ff",
+                    "surface-dim": "#d3daea",
+                    "tertiary": "#000f07",
+                    "on-background": "#151c27",
+                    "surface-container-highest": "#dce2f3",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#dce2f3",
+                    "surface-container-high": "#e2e8f8",
+                    "on-secondary-fixed": "#2a1700",
+                    "secondary-fixed": "#ffddb8",
+                    "on-tertiary-fixed": "#002114",
+                    "on-secondary-container": "#684000",
+                    "tertiary-fixed-dim": "#68dba9",
+                    "surface-bright": "#f9f9ff",
+                    "on-tertiary-container": "#179c6e",
+                    "on-surface": "#151c27",
+                    "outline": "#787680",
+                    "on-primary-container": "#8683ba",
+                    "inverse-primary": "#c4c1fb",
+                    "on-secondary-fixed-variant": "#653e00",
+                    "secondary-fixed-dim": "#ffb95f",
+                    "tertiary-container": "#002819",
+                    "surface-container-low": "#f0f3ff",
+                    "on-tertiary-fixed-variant": "#005137",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#ebf1ff",
+                    "primary-fixed-dim": "#c4c1fb",
+                    "on-secondary": "#ffffff",
+                    "primary": "#070235",
+                    "on-primary-fixed-variant": "#444173",
+                    "on-primary-fixed": "#181445",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#855300",
+                    "on-surface-variant": "#47464f",
+                    "error": "#ba1a1a",
+                    "primary-container": "#1e1b4b",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#5b598c",
+                    "primary-fixed": "#e3dfff",
+                    "surface": "#f9f9ff",
+                    "secondary-container": "#fea619",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#2a313d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "8px",
+                    "container-max": "1280px",
+                    "lg": "24px",
+                    "xl": "48px",
+                    "xs": "4px",
+                    "unit": "4px",
+                    "md": "16px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-sm": [
+                            "Inter"
+                    ],
+                    "h1": [
+                            "Inter"
+                    ],
+                    "formula": [
+                            "JetBrains Mono"
+                    ],
+                    "h3": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "h2": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "1",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "h1": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "formula": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "h3": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "h2": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "letterSpacing": "-0.015em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+        }
+        }
+      }
+    </script>
+<style>
+        /* Hide scrollbar for gallery but keep functionality */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background w-full h-screen overflow-hidden flex flex-col font-body-md text-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- 
+      Semantic Shell Suppression: 
+      This is a highly task-focused screen (Camera/Capture). 
+      Global Navigation (TopAppBar & SideNavBar) is strictly suppressed 
+      to prioritize the cognitive canvas and immediate action.
+    -->
+<!-- Task Header (Clinical & Minimalist) -->
+<header class="w-full max-w-[768px] mx-auto h-16 px-6 flex items-center justify-between shrink-0 z-20">
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-variant transition-colors group focus:outline-none focus:ring-2 focus:ring-primary/20">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<h1 class="font-h3 text-h3 text-on-surface">Capture Doubt</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-variant transition-colors group focus:outline-none focus:ring-2 focus:ring-primary/20">
+<span class="material-symbols-outlined text-[24px]">flash_auto</span>
+</button>
+</header>
+<!-- Main Viewfinder Canvas -->
+<main class="flex-1 w-full max-w-[768px] mx-auto flex flex-col relative px-4 pb-6">
+<!-- Camera Viewfinder Container -->
+<div class="flex-1 w-full bg-tertiary rounded-xl overflow-hidden relative shadow-sm border border-outline-variant flex items-center justify-center group">
+<!-- Simulated Camera Feed -->
+<div class="absolute inset-0 bg-cover bg-center opacity-90 transition-opacity duration-300" data-alt="A top-down view of a complex, handwritten mathematical equation on crisp white graph paper, illuminated by stark, clinical white lighting. The environment feels high-tech and academic, with deep indigo shadows contrasting against the bright paper. A sleek metal pen rests nearby, emphasizing precision and focus in a minimalist modern study setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAVVeYpDxRWRUCrO8c3dGvsPoK2A_UULnrTlonIfgpM-wJTprklECv4-zQZl2c0o3K3qQS7xeGVf1QpE7-DYNVngou2zskDuRXw6g-cLxyx8kUtJkH3-H7LRiurmsLeHDYh6BG1k5Yo8FqSGAoqeyBiwF_4OHxg0aS8YavVGFhZ9seCr6bt9WiJAHGQQ6duEEfGRtT66WYfsB_YRCMlgm_g7pmU1OCuRG9EHo0rQNv1h_2edxKXa8IwiMaF4rB95VtxkDJ55ACzg4I')">
+</div>
+<!-- Mathematical Grid Overlay (Subtle) -->
+<div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:40px_40px] pointer-events-none"></div>
+<!-- Precision Reticle / Frame -->
+<div class="absolute inset-8 md:inset-16 pointer-events-none flex flex-col justify-between transition-all duration-300">
+<!-- Top Row -->
+<div class="flex justify-between w-full">
+<div class="w-12 h-12 border-t-[3px] border-l-[3px] border-primary-fixed opacity-80 rounded-tl-sm"></div>
+<div class="w-12 h-12 border-t-[3px] border-r-[3px] border-primary-fixed opacity-80 rounded-tr-sm"></div>
+</div>
+<!-- Bottom Row -->
+<div class="flex justify-between w-full">
+<div class="w-12 h-12 border-b-[3px] border-l-[3px] border-primary-fixed opacity-80 rounded-bl-sm"></div>
+<div class="w-12 h-12 border-b-[3px] border-r-[3px] border-primary-fixed opacity-80 rounded-br-sm"></div>
+</div>
+</div>
+<!-- Instruction Pill -->
+<div class="absolute top-1/4 transform -translate-y-1/2 bg-surface-container-lowest/80 backdrop-blur-md px-6 py-3 rounded-full border border-outline-variant shadow-sm z-10">
+<p class="font-label-sm text-label-sm text-on-surface tracking-wide uppercase">Align your question within the frame</p>
+</div>
+<!-- Center Focus Indicator -->
+<div class="absolute w-2 h-2 rounded-full bg-primary-fixed opacity-50 shadow-[0_0_8px_rgba(196,193,251,0.8)] pointer-events-none"></div>
+</div>
+<!-- Action Controls -->
+<div class="mt-xl shrink-0 flex items-center justify-between px-6">
+<!-- Upload Option -->
+<button class="flex flex-col items-center gap-2 group focus:outline-none">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest border border-outline-variant flex items-center justify-center text-on-surface-variant group-hover:text-primary group-hover:border-primary/30 transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px]">photo_library</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary transition-colors">Upload</span>
+</button>
+<!-- Primary Shutter Button -->
+<button class="relative w-20 h-20 flex items-center justify-center group focus:outline-none focus:ring-4 focus:ring-primary/20 rounded-full">
+<!-- Outer Ring -->
+<div class="absolute inset-0 rounded-full border-[3px] border-outline-variant group-hover:border-primary transition-colors duration-200"></div>
+<!-- Inner Button -->
+<div class="w-14 h-14 bg-surface-container-lowest rounded-full shadow-sm group-active:scale-95 transition-transform duration-150 flex items-center justify-center border border-outline-variant/50">
+<div class="w-12 h-12 bg-primary rounded-full group-hover:bg-primary-container transition-colors duration-200"></div>
+</div>
+</button>
+<!-- Type Option -->
+<button class="flex flex-col items-center gap-2 group focus:outline-none">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest border border-outline-variant flex items-center justify-center text-on-surface-variant group-hover:text-primary group-hover:border-primary/30 transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px]">keyboard</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary transition-colors">Type Doubt</span>
+</button>
+</div>
+<!-- Recent Gallery (Horizontal Scroll) -->
+<div class="mt-lg shrink-0 -mx-4 px-4 overflow-hidden">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-sm px-2 uppercase tracking-wide">Recent Captures</p>
+<div class="flex gap-sm overflow-x-auto pb-4 pt-1 px-2 snap-x hide-scrollbar">
+<!-- Thumbnail 1 -->
+<button class="w-16 h-16 shrink-0 snap-start rounded-lg border border-outline-variant overflow-hidden shadow-sm relative focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background group">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A close-up macro shot of a physics textbook showing complex equations, bathed in stark, clinical white light. The image features a minimalist modern aesthetic with deep indigo brand color hints in the shadows, suggesting an intense study session." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtcHrdLwgMJ6ADMoJV5XmdOHli97Z646DA5JiS76OaHBw40pcgXfT81W1XIy1Ft8CWnlHhQzjY9tGnnXdYvnYYjKK_QN9CkTdE4HCllq0ShrJHmufxAV9q1DsiPJj1fAV4gOzpXMljVKiOXLvYaENsWmQwlNgfcjCvl_5Hjm_dXIAomWwk3Y-aIqwiV5da6Dy7IqJVMWzcl-tcyt5LOI1Hj-C_CwyDGudFYqrnFN5bg4ysWVx8YDwKE24pwG0Q9Oo7ZTCtuZPlfQbs"/>
+</button>
+<!-- Thumbnail 2 -->
+<button class="w-16 h-16 shrink-0 snap-start rounded-lg border border-outline-variant overflow-hidden shadow-sm relative focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background group">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A high-contrast photograph of handwritten geometry notes on bright white paper. The clinical lighting emphasizes the sharp angles of the drawn triangles, fitting the data-forward, precise academic visual identity. Soft grays and whites dominate the frame." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhMUBe9mMOteCwlP-AZkHDCxAVc6Xeghi1qalsw8Np7VXMsofLMp7Jqx2TzYocnjwwI_EdwU9sGFh2S-4SSMbgMbaK4mvulMI2klc2_oeNnhLcCxGD9ySRkmtq568gTLXIfNuRYtYW1ARASsQdEkulAJniJ-t2UjGUAd6mg_ukf5K4ytQBFLdkaRJwPxwRwTPedRlfmDpyA60NKwZ3lOXRD7qihpHmCkhTBdXlbNgJwj_-lwEAyFJ_tZq3abwuMa-1L1gBafTDJpBV"/>
+</button>
+<!-- Thumbnail 3 -->
+<button class="w-16 h-16 shrink-0 snap-start rounded-lg border border-outline-variant overflow-hidden shadow-sm relative focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background group">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A fragment of a digital tablet screen displaying lines of computer code in JetBrains Mono font. The glow of the screen contrasts with the surrounding clinical darkness, embodying a high-tech, minimalist approach to academic problem-solving." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV0fggYaqeRdXael6ZdxxDYfhvgzb8Sz8UbsDEU4aIHXQd9yMbcu-bOQkiUOA710Y7Jr_lmJ5i9w-N6CimsjvWZdGCPsDtbUntCWY5xqHGVt4_bAcjHD-kYQhGcYgIhAYjxkHuQKtfboT4czljyw0tFlhLefFGUHoRG4DhmmffFw2JcFvq8o_7QpUTDxrnAKtl--9MctKZigKekWbLORvQKP5jR5d4ypkkMr-aI5nXsvOTppxvL9p9wFvAIPPCah1l6dzkI-bTKbe6"/>
+</button>
+<!-- Thumbnail 4 -->
+<button class="w-16 h-16 shrink-0 snap-start rounded-lg border border-outline-variant overflow-hidden shadow-sm relative flex items-center justify-center bg-surface-container hover:bg-surface-container-high transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background">
+<span class="material-symbols-outlined text-on-surface-variant">more_horiz</span>
+</button>
+</div>
+</div>
+</main>
+</body></html>

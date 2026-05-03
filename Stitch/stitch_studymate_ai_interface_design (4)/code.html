@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Answer Grader Results - StudyMate AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed-variant": "#653e00",
+                      "tertiary-container": "#002819",
+                      "surface-bright": "#f9f9ff",
+                      "tertiary-fixed-dim": "#68dba9",
+                      "primary-fixed": "#e3dfff",
+                      "on-secondary-fixed": "#2a1700",
+                      "on-tertiary-container": "#179c6e",
+                      "on-background": "#151c27",
+                      "tertiary-fixed": "#85f8c4",
+                      "secondary": "#855300",
+                      "surface-container": "#e7eefe",
+                      "background": "#f9f9ff",
+                      "on-primary": "#ffffff",
+                      "inverse-on-surface": "#ebf1ff",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-variant": "#dce2f3",
+                      "secondary-fixed-dim": "#ffb95f",
+                      "surface-container-highest": "#dce2f3",
+                      "on-primary-container": "#8683ba",
+                      "on-error-container": "#93000a",
+                      "primary-container": "#1e1b4b",
+                      "tertiary": "#000f07",
+                      "primary": "#070235",
+                      "error": "#ba1a1a",
+                      "secondary-fixed": "#ffddb8",
+                      "primary-fixed-dim": "#c4c1fb",
+                      "surface-container-low": "#f0f3ff",
+                      "on-primary-fixed": "#181445",
+                      "secondary-container": "#fea619",
+                      "surface-dim": "#d3daea",
+                      "inverse-primary": "#c4c1fb",
+                      "error-container": "#ffdad6",
+                      "on-primary-fixed-variant": "#444173",
+                      "surface-tint": "#5b598c",
+                      "on-surface": "#151c27",
+                      "outline-variant": "#c8c5d0",
+                      "outline": "#787680",
+                      "on-tertiary-fixed": "#002114",
+                      "on-tertiary-fixed-variant": "#005137",
+                      "on-error": "#ffffff",
+                      "surface-container-high": "#e2e8f8",
+                      "inverse-surface": "#2a313d",
+                      "on-secondary-container": "#684000",
+                      "surface": "#f9f9ff",
+                      "on-tertiary": "#ffffff",
+                      "on-surface-variant": "#47464f",
+                      "on-secondary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "4px",
+                      "xs": "4px",
+                      "sm": "8px",
+                      "md": "16px",
+                      "container-max": "1280px",
+                      "lg": "24px",
+                      "gutter": "24px",
+                      "xl": "48px"
+              },
+              "fontFamily": {
+                      "h3": [
+                              "Inter"
+                      ],
+                      "h1": [
+                              "Inter"
+                      ],
+                      "h2": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "formula": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "h3": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "h1": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "h2": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "-0.015em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "formula": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      }
+              }
+      },
+          },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+          font-family: 'Material Symbols Outlined';
+          font-weight: normal;
+          font-style: normal;
+          font-size: 24px;
+          line-height: 1;
+          letter-spacing: normal;
+          text-transform: none;
+          display: inline-block;
+          white-space: nowrap;
+          word-wrap: normal;
+          direction: ltr;
+          -webkit-font-feature-settings: 'liga';
+          -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</head>
+<body class="bg-background text-[#1E1B4B] font-body-md min-h-screen flex flex-col md:flex-row">
+<!-- SideNavBar -->
+<nav class="bg-surface-container-lowest text-[#1E1B4B] border-r border-outline-variant h-screen w-64 fixed left-0 top-0 hidden md:flex flex-col py-lg gap-sm z-30">
+<div class="px-gutter mb-lg flex items-center gap-sm">
+<span class="material-symbols-outlined text-[#1E1B4B] text-2xl" data-icon="school" data-weight="fill" style="font-variation-settings: 'FILL' 1;">school</span>
+<div>
+<h1 class="font-h3 text-h3 text-[#1E1B4B] tracking-tight">StudyMate AI</h1>
+<p class="font-label-sm text-label-sm text-outline">Academic Rigor</p>
+</div>
+</div>
+<div class="flex-1 px-sm space-y-unit">
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-outline hover:bg-surface-container-low hover:text-[#1E1B4B] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="menu_book">menu_book</span>
+<span class="font-body-md text-body-md font-medium">Subjects</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-outline hover:bg-surface-container-low hover:text-[#1E1B4B] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="smart_toy">smart_toy</span>
+<span class="font-body-md text-body-md font-medium">AI Assistant</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg bg-surface-container text-[#1E1B4B] border-l-[3px] border-[#1E1B4B] transition-all duration-200" href="#" style="padding-left: 13px;">
+<span class="material-symbols-outlined text-[20px]" data-icon="leaderboard">leaderboard</span>
+<span class="font-body-md text-body-md font-medium">Progress</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-outline hover:bg-surface-container-low hover:text-[#1E1B4B] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="timer">timer</span>
+<span class="font-body-md text-body-md font-medium">Focus Timer</span>
+</a>
+</div>
+<div class="px-gutter mt-auto">
+<button class="w-full bg-[#1E1B4B] text-on-primary font-body-md text-body-md py-sm rounded-lg hover:bg-[#1E1B4B]/90 transition-colors">
+                Start Study Session
+            </button>
+</div>
+</nav>
+<!-- TopAppBar (Mobile) -->
+<header class="bg-surface-container-lowest/80 backdrop-blur-md text-[#1E1B4B] font-body-md flex justify-between items-center w-full px-gutter h-16 z-40 md:hidden sticky top-0 border-b border-outline-variant shadow-sm">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-[#1E1B4B]" data-icon="school" data-weight="fill" style="font-variation-settings: 'FILL' 1;">school</span>
+<span class="font-h3 text-h3 font-bold tracking-tight text-[#1E1B4B]">StudyMate AI</span>
+</div>
+<button class="text-outline hover:text-[#1E1B4B] transition-colors">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</header>
+<!-- Main Canvas -->
+<main class="flex-1 md:ml-64 p-gutter max-w-container-max mx-auto w-full">
+<div class="mb-lg flex justify-between items-end border-b border-outline-variant pb-sm">
+<div>
+<p class="font-label-sm text-label-sm text-outline mb-unit uppercase tracking-wider">Evaluation Report</p>
+<h1 class="font-h1 text-h1 text-[#1E1B4B]">Answer Grader Results</h1>
+</div>
+<button class="flex items-center gap-unit text-[#1E1B4B] hover:text-[#1E1B4B]/80 transition-colors font-body-md text-body-md">
+<span class="material-symbols-outlined text-[20px]" data-icon="download">download</span>
+                Export PDF
+            </button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg">
+<!-- Left Column: Score & Metrics -->
+<div class="lg:col-span-4 space-y-lg">
+<!-- Overall Score Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-lg shadow-sm flex flex-col items-center justify-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-[#1E1B4B]"></div>
+<h2 class="font-h3 text-h3 text-[#1E1B4B] mb-lg w-full text-left">Overall Assessment</h2>
+<div class="relative w-48 h-48 flex items-center justify-center">
+<!-- Decorative SVG Ring -->
+<svg class="absolute inset-0 w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle class="text-surface-container-high" cx="50" cy="50" fill="none" r="46" stroke="currentColor" stroke-width="2"></circle>
+<circle class="text-[#1E1B4B]" cx="50" cy="50" fill="none" r="46" stroke="currentColor" stroke-dasharray="289" stroke-dashoffset="43.35" stroke-linecap="round" stroke-width="2"></circle>
+</svg>
+<div class="text-center z-10 flex flex-col items-center justify-center">
+<span class="font-h1 text-[64px] font-bold text-[#1E1B4B] leading-none tracking-tighter">8.5</span>
+<span class="font-body-md text-body-md text-outline mt-unit">/ 10</span>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-emerald-700 bg-emerald-50 px-sm py-unit rounded mt-lg">Excellent Comprehension</p>
+</div>
+<!-- Performance Metrics Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-lg shadow-sm">
+<h2 class="font-h3 text-h3 text-[#1E1B4B] mb-md">Performance Metrics</h2>
+<div class="space-y-md">
+<!-- Accuracy -->
+<div>
+<div class="flex justify-between items-center mb-unit">
+<span class="font-body-md text-body-md text-[#1E1B4B]/80">Accuracy</span>
+<span class="font-formula text-formula text-[#1E1B4B] font-medium">9.0/10</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-emerald-500 rounded-full" style="width: 90%;"></div>
+</div>
+</div>
+<!-- Depth -->
+<div>
+<div class="flex justify-between items-center mb-unit">
+<span class="font-body-md text-body-md text-[#1E1B4B]/80">Depth of Analysis</span>
+<span class="font-formula text-formula text-[#1E1B4B] font-medium">8.0/10</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-blue-500 rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+<!-- Formatting -->
+<div>
+<div class="flex justify-between items-center mb-unit">
+<span class="font-body-md text-body-md text-[#1E1B4B]/80">Structure &amp; Formatting</span>
+<span class="font-formula text-formula text-[#1E1B4B] font-medium">8.5/10</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-purple-500 rounded-full" style="width: 85%;"></div>
+</div>
+</div>
+<!-- Logic -->
+<div>
+<div class="flex justify-between items-center mb-unit">
+<span class="font-body-md text-body-md text-[#1E1B4B]/80">Logical Flow</span>
+<span class="font-formula text-formula text-[#1E1B4B] font-medium">8.5/10</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-amber-500 rounded-full" style="width: 85%;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Detailed Feedback -->
+<div class="lg:col-span-8 space-y-lg flex flex-col">
+<!-- Strengths Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden flex">
+<div class="w-[3px] bg-emerald-500 flex-shrink-0"></div>
+<div class="p-lg w-full">
+<div class="flex items-center gap-sm mb-md">
+<span class="material-symbols-outlined text-emerald-600" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<h3 class="font-h3 text-h3 text-[#1E1B4B]">Strengths Identified</h3>
+</div>
+<ul class="space-y-sm font-body-md text-body-md text-[#1E1B4B]/80 list-disc list-inside marker:text-outline-variant pl-sm">
+<li>Demonstrates a strong grasp of the core concepts related to macro-economic theory.</li>
+<li>Provides clear, real-world examples to support abstract arguments.</li>
+<li>The thesis statement is robust and well-positioned in the introductory paragraph.</li>
+</ul>
+</div>
+</div>
+<!-- Areas for Improvement Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden flex">
+<div class="w-[3px] bg-amber-500 flex-shrink-0"></div>
+<div class="p-lg w-full">
+<div class="flex items-center gap-sm mb-md">
+<span class="material-symbols-outlined text-amber-500" data-icon="lightbulb" data-weight="fill" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+<h3 class="font-h3 text-h3 text-[#1E1B4B]">Areas for Improvement</h3>
+</div>
+<ul class="space-y-sm font-body-md text-body-md text-[#1E1B4B]/80 list-disc list-inside marker:text-outline-variant pl-sm">
+<li>Transitions between the second and third main body paragraphs are slightly abrupt. Consider using transitional phrases to bridge these ideas.</li>
+<li>The conclusion introduces a minor new point regarding fiscal policy; ensure conclusions only summarize previously established arguments.</li>
+<li>Citation formatting requires review (e.g., consistent use of APA 7th Edition style).</li>
+</ul>
+</div>
+</div>
+<!-- Model Answer Segment -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden flex">
+<div class="w-[3px] bg-[#1E1B4B] flex-shrink-0"></div>
+<div class="p-lg w-full">
+<div class="flex items-center justify-between mb-md">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-[#1E1B4B]" data-icon="library_books" data-weight="fill" style="font-variation-settings: 'FILL' 1;">library_books</span>
+<h3 class="font-h3 text-h3 text-[#1E1B4B]">Model Answer Reference</h3>
+</div>
+<button class="text-xs font-medium text-[#1E1B4B] border border-outline-variant rounded px-2 py-1 hover:bg-surface-container-low transition-colors">Compare</button>
+</div>
+<div class="bg-surface-container-low p-md rounded font-formula text-formula text-[#1E1B4B]/80 border border-outline-variant/50">
+<p class="mb-2">"While Keynesian economics advocates for active government intervention to manage aggregate demand, monetarism emphasizes the role of governments in controlling the money supply to influence the economy..."</p>
+<p class="text-xs text-outline italic mt-sm font-body-md">// Note the precise distinction drawn between the two schools of thought.</p>
+</div>
+</div>
+</div>
+<!-- Examiner Note -->
+<div class="bg-[#F3F4F6] p-md rounded-xl border border-outline-variant/30 flex gap-md items-start shadow-sm">
+<span class="material-symbols-outlined text-outline mt-unit" data-icon="info">info</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-xs">Examiner's Note</p>
+<p class="font-body-md text-body-md text-[#1E1B4B]/80 italic leading-relaxed">
+                            "A highly commendable effort. The student has shown significant progress in analytical reasoning compared to previous submissions. Focusing on structural fluidity will easily push this into the top percentile bracket."
+                        </p>
+</div>
+</div>
+<div class="mt-auto pt-lg flex gap-md justify-end">
+<button class="px-md py-sm rounded-lg border border-outline-variant text-[#1E1B4B] font-medium hover:bg-surface-container-low transition-colors">Retry</button>
+<button class="px-md py-sm rounded-lg bg-[#1E1B4B] text-white font-medium hover:bg-[#1E1B4B]/90 transition-colors">New Question</button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

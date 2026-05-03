@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>StudyPro - Quiz</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "secondary-fixed": "#ffddb8",
+                  "outline": "#787680",
+                  "secondary-fixed-dim": "#ffb95f",
+                  "secondary-container": "#fea619",
+                  "on-background": "#151c27",
+                  "on-secondary-fixed-variant": "#653e00",
+                  "surface-container-low": "#f0f3ff",
+                  "surface-container-high": "#e2e8f8",
+                  "inverse-primary": "#c4c1fb",
+                  "background": "#f9f9ff",
+                  "surface-variant": "#dce2f3",
+                  "on-surface": "#151c27",
+                  "on-secondary-fixed": "#2a1700",
+                  "surface-container": "#e7eefe",
+                  "primary": "#070235",
+                  "outline-variant": "#c8c5d0",
+                  "on-error-container": "#93000a",
+                  "surface-bright": "#f9f9ff",
+                  "primary-container": "#1e1b4b",
+                  "secondary": "#855300",
+                  "error": "#ba1a1a",
+                  "error-container": "#ffdad6",
+                  "on-primary-fixed-variant": "#444173",
+                  "primary-fixed-dim": "#c4c1fb",
+                  "on-tertiary-fixed-variant": "#005137",
+                  "tertiary-fixed": "#85f8c4",
+                  "surface-dim": "#d3daea",
+                  "surface-container-lowest": "#ffffff",
+                  "on-secondary-container": "#684000",
+                  "surface-container-highest": "#dce2f3",
+                  "on-secondary": "#ffffff",
+                  "on-primary": "#ffffff",
+                  "surface-tint": "#5b598c",
+                  "on-tertiary": "#ffffff",
+                  "on-tertiary-fixed": "#002114",
+                  "tertiary-fixed-dim": "#68dba9",
+                  "inverse-on-surface": "#ebf1ff",
+                  "primary-fixed": "#e3dfff",
+                  "on-error": "#ffffff",
+                  "on-primary-fixed": "#181445",
+                  "surface": "#f9f9ff",
+                  "tertiary-container": "#002819",
+                  "on-surface-variant": "#47464f",
+                  "on-primary-container": "#8683ba",
+                  "tertiary": "#000f07",
+                  "inverse-surface": "#2a313d",
+                  "on-tertiary-container": "#179c6e"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "lg": "24px",
+                  "gutter": "24px",
+                  "container-max": "1280px",
+                  "xs": "4px",
+                  "xl": "48px",
+                  "unit": "4px",
+                  "sm": "8px",
+                  "md": "16px"
+          },
+          "fontFamily": {
+                  "label-sm": [
+                          "Inter"
+                  ],
+                  "formula": [
+                          "JetBrains Mono"
+                  ],
+                  "h2": [
+                          "Inter"
+                  ],
+                  "body-lg": [
+                          "Inter"
+                  ],
+                  "h1": [
+                          "Inter"
+                  ],
+                  "h3": [
+                          "Inter"
+                  ],
+                  "body-md": [
+                          "Inter"
+                  ]
+          },
+          "fontSize": {
+                  "label-sm": [
+                          "12px",
+                          {
+                                  "lineHeight": "1",
+                                  "fontWeight": "500"
+                          }
+                  ],
+                  "formula": [
+                          "14px",
+                          {
+                                  "lineHeight": "1.5",
+                                  "fontWeight": "400"
+                          }
+                  ],
+                  "h2": [
+                          "24px",
+                          {
+                                  "lineHeight": "1.3",
+                                  "letterSpacing": "-0.015em",
+                                  "fontWeight": "600"
+                          }
+                  ],
+                  "body-lg": [
+                          "16px",
+                          {
+                                  "lineHeight": "1.6",
+                                  "fontWeight": "400"
+                          }
+                  ],
+                  "h1": [
+                          "32px",
+                          {
+                                  "lineHeight": "1.2",
+                                  "letterSpacing": "-0.02em",
+                                  "fontWeight": "700"
+                          }
+                  ],
+                  "h3": [
+                          "18px",
+                          {
+                                  "lineHeight": "1.4",
+                                  "letterSpacing": "-0.01em",
+                                  "fontWeight": "600"
+                          }
+                  ],
+                  "body-md": [
+                          "14px",
+                          {
+                                  "lineHeight": "1.5",
+                                  "fontWeight": "400"
+                          }
+                  ]
+          }
+  },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background min-h-screen flex flex-col font-body-md text-body-md text-on-background antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Task Header (Navigation Shell Suppressed due to focused intent) -->
+<header class="flex items-center justify-between px-md py-sm bg-surface">
+<button class="p-xs text-on-surface-variant hover:bg-surface-variant rounded-full transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold tracking-wide">Physics Review</span>
+<button aria-label="More options" class="p-xs text-on-surface-variant hover:bg-surface-variant rounded-full transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</header>
+<!-- Progress Bar -->
+<div class="w-full h-xs bg-surface-variant">
+<div class="h-full bg-primary rounded-r-full transition-all duration-300 ease-out" style="width: 20%;"></div>
+</div>
+<main class="flex-1 flex flex-col max-w-[768px] mx-auto w-full relative">
+<!-- Meta Row -->
+<div class="px-lg pt-lg pb-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-bold">Q4 of 20</span>
+<div class="flex items-center gap-xs bg-secondary-container text-on-secondary-container px-sm py-[4px] rounded-full shadow-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="timer">timer</span>
+<span class="font-formula text-formula font-bold tracking-tight">25:00</span>
+</div>
+</div>
+<!-- Question Canvas -->
+<div class="px-lg py-md">
+<h1 class="font-h2 text-h2 text-on-surface leading-snug">
+        In a simple circuit, if the voltage is doubled and resistance is halved, the current will...
+      </h1>
+</div>
+<!-- Options Grid -->
+<div class="px-lg flex flex-col gap-sm mt-sm pb-xl">
+<!-- Option A -->
+<button class="w-full flex items-center justify-between p-md border border-outline-variant rounded-xl bg-surface hover:bg-surface-variant transition-colors text-left group">
+<div class="flex items-center gap-md">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant group-hover:bg-inverse-primary group-hover:text-primary transition-colors">A</div>
+<span class="font-body-lg text-body-lg text-on-surface">Remain the same</span>
+</div>
+<div class="w-5 h-5 rounded-full border border-outline-variant group-hover:border-primary transition-colors"></div>
+</button>
+<!-- Option B (Correct Selected State) -->
+<button class="w-full flex items-center justify-between p-md border-2 border-tertiary-fixed bg-surface rounded-xl text-left shadow-[0_0_0_1px_rgba(133,248,196,0.3)]">
+<div class="flex items-center gap-md">
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed flex items-center justify-center font-label-sm text-label-sm text-on-tertiary-fixed">B</div>
+<span class="font-body-lg text-body-lg text-on-surface font-semibold">Quadruple</span>
+</div>
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[16px]" data-icon="check" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+</button>
+<!-- Option C -->
+<button class="w-full flex items-center justify-between p-md border border-outline-variant rounded-xl bg-surface hover:bg-surface-variant transition-colors text-left group">
+<div class="flex items-center gap-md">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant group-hover:bg-inverse-primary group-hover:text-primary transition-colors">C</div>
+<span class="font-body-lg text-body-lg text-on-surface">Double</span>
+</div>
+<div class="w-5 h-5 rounded-full border border-outline-variant group-hover:border-primary transition-colors"></div>
+</button>
+<!-- Option D -->
+<button class="w-full flex items-center justify-between p-md border border-outline-variant rounded-xl bg-surface hover:bg-surface-variant transition-colors text-left group">
+<div class="flex items-center gap-md">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center font-label-sm text-label-sm text-on-surface-variant group-hover:bg-inverse-primary group-hover:text-primary transition-colors">D</div>
+<span class="font-body-lg text-body-lg text-on-surface">Halve</span>
+</div>
+<div class="w-5 h-5 rounded-full border border-outline-variant group-hover:border-primary transition-colors"></div>
+</button>
+</div>
+<!-- Explanation Card (Dark Surface) -->
+<div class="mt-auto bg-inverse-surface rounded-t-[32px] p-lg shadow-[0_-8px_30px_-10px_rgba(0,0,0,0.3)] flex flex-col gap-md relative overflow-hidden z-10 w-full">
+<!-- Drag handle visual -->
+<div class="absolute top-sm left-1/2 -translate-x-1/2 w-12 h-[4px] bg-outline rounded-full opacity-40"></div>
+<div class="flex items-center gap-sm mt-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed/20 flex items-center justify-center text-tertiary-fixed">
+<span class="material-symbols-outlined text-[18px]" data-icon="lightbulb" data-weight="fill" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</div>
+<h3 class="font-h3 text-h3 text-inverse-on-surface">Why this is correct</h3>
+</div>
+<p class="font-body-md text-body-md text-surface-variant">
+        According to Ohm's Law, current (<span class="font-formula text-formula text-inverse-on-surface">I</span>) is directly proportional to voltage (<span class="font-formula text-formula text-inverse-on-surface">V</span>) and inversely proportional to resistance (<span class="font-formula text-formula text-inverse-on-surface">R</span>).
+      </p>
+<!-- Code/Formula Block -->
+<div class="bg-primary-container border border-primary-container/50 rounded-xl p-md mt-sm shadow-inner">
+<div class="flex flex-col gap-xs font-formula text-formula">
+<div class="flex gap-sm">
+<span class="text-surface-variant w-4 text-right select-none">1</span>
+<span class="text-tertiary-fixed">I = V / R</span>
+</div>
+<div class="flex gap-sm">
+<span class="text-surface-variant w-4 text-right select-none">2</span>
+<span class="text-inverse-primary">I' = (2V) / (R / 2)</span>
+</div>
+<div class="flex gap-sm">
+<span class="text-surface-variant w-4 text-right select-none">3</span>
+<span class="text-inverse-on-surface">I' = 4 * (V / R)</span>
+</div>
+<div class="flex gap-sm pt-sm mt-xs border-t border-primary/30">
+<span class="text-surface-variant w-4 text-right select-none"></span>
+<span class="text-tertiary-fixed font-bold">I' = 4I</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-sm py-sm bg-inverse-primary text-on-primary-container font-h3 text-h3 rounded-lg hover:bg-primary-fixed transition-colors">
+        Continue
+      </button>
+</div>
+</main>
+</body></html>

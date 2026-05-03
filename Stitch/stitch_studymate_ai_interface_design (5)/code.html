@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>StudyFlow - Start Study Session</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#85f8c4",
+                        "surface-container": "#e7eefe",
+                        "outline-variant": "#c8c5d0",
+                        "background": "#f9f9ff",
+                        "surface-dim": "#d3daea",
+                        "tertiary": "#000f07",
+                        "on-background": "#151c27",
+                        "surface-container-highest": "#dce2f3",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#dce2f3",
+                        "surface-container-high": "#e2e8f8",
+                        "on-secondary-fixed": "#2a1700",
+                        "secondary-fixed": "#ffddb8",
+                        "on-tertiary-fixed": "#002114",
+                        "on-secondary-container": "#684000",
+                        "tertiary-fixed-dim": "#68dba9",
+                        "surface-bright": "#f9f9ff",
+                        "on-tertiary-container": "#179c6e",
+                        "on-surface": "#151c27",
+                        "outline": "#787680",
+                        "on-primary-container": "#8683ba",
+                        "inverse-primary": "#c4c1fb",
+                        "on-secondary-fixed-variant": "#653e00",
+                        "secondary-fixed-dim": "#ffb95f",
+                        "tertiary-container": "#002819",
+                        "surface-container-low": "#f0f3ff",
+                        "on-tertiary-fixed-variant": "#005137",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#ebf1ff",
+                        "primary-fixed-dim": "#c4c1fb",
+                        "on-secondary": "#ffffff",
+                        "primary": "#070235",
+                        "on-primary-fixed-variant": "#444173",
+                        "on-primary-fixed": "#181445",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#855300",
+                        "on-surface-variant": "#47464f",
+                        "error": "#ba1a1a",
+                        "primary-container": "#1e1b4b",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#5b598c",
+                        "primary-fixed": "#e3dfff",
+                        "surface": "#f9f9ff",
+                        "secondary-container": "#fea619",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#2a313d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "container-max": "1280px",
+                        "lg": "24px",
+                        "xl": "48px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "md": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "h1": ["Inter"],
+                        "formula": ["JetBrains Mono"],
+                        "h3": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h2": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "h1": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "formula": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "h3": ["18px", { "lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h2": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.015em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col items-center justify-center p-6">
+<div class="w-full max-w-[768px] mx-auto bg-surface-container-lowest rounded-xl border border-surface-dim shadow-sm overflow-hidden flex flex-col md:flex-row">
+<div class="hidden md:flex flex-col justify-between w-1/3 bg-surface-container-low p-lg border-r border-surface-dim">
+<div>
+<h1 class="font-h2 text-h2 text-on-surface mb-sm">Session<br/>Setup</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Configure your environment for optimal cognitive focus.</p>
+</div>
+<div class="relative w-full aspect-square rounded-lg overflow-hidden border border-outline-variant/30 shadow-sm mt-xl">
+<img alt="Study focus area" class="object-cover w-full h-full grayscale opacity-80" data-alt="A meticulously organized minimalist desk setup in a bright, modern room. The lighting is soft and natural, casting gentle shadows that enhance the clean lines of the objects. The scene features a sleek laptop, a neatly stacked pile of premium notebooks, and a simple ceramic mug of black coffee. The overarching style is highly functional and serene, embodying a sophisticated 'data-forward' aesthetic with a palette dominated by crisp whites, subtle grays, and deep indigo accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhTSYqqSCcJweJ62fKCFQ0nMY-UH0FSdXK1hM2vS9SnPtfnJVm1CFyDeq3oLTMiE7CeWpYFBPrHoNU89XJwgfQtyXUXKt6N8L3lwvbnOFnOZaNg2AujIvyfBWmgSNbGx5lqpFfbsl7u-8h7tLvjDEH4qlF83tjfAYdx7WhBFDtUig6vU2V0Fu48zuhWaab3sM1GQZrVZ-wWq6yMa8oJj-aaVgaRqCazf4jt9B39a2nlg28TbXbPNCowMO-X-dra1yUgXG2tWEi3mDg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 to-transparent"></div>
+</div>
+</div>
+<div class="w-full md:w-2/3 p-lg flex flex-col gap-xl">
+<div class="flex flex-col gap-sm">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Select Subject</label>
+<div class="flex overflow-x-auto pb-xs gap-sm snap-x scrollbar-hide -mx-xs px-xs">
+<button class="snap-start shrink-0 px-md py-sm rounded-full bg-primary/10 border border-primary/20 text-primary font-body-md text-body-md font-medium flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+                        Neuroscience
+                    </button>
+<button class="snap-start shrink-0 px-md py-sm rounded-full bg-surface hover:bg-surface-dim border border-outline-variant text-on-surface-variant font-body-md text-body-md transition-colors duration-200">
+                        Advanced Calculus
+                    </button>
+<button class="snap-start shrink-0 px-md py-sm rounded-full bg-surface hover:bg-surface-dim border border-outline-variant text-on-surface-variant font-body-md text-body-md transition-colors duration-200">
+                        World History
+                    </button>
+<button class="snap-start shrink-0 px-md py-sm rounded-full bg-surface hover:bg-surface-dim border border-outline-variant text-on-surface-variant font-body-md text-body-md transition-colors duration-200">
+                        Organic Chemistry
+                    </button>
+</div>
+</div>
+<div class="flex flex-col gap-sm">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Target Chapter</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-lowest border border-outline-variant rounded-lg px-md py-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-shadow duration-200">
+<option disabled="" selected="" value="">Select a chapter...</option>
+<option value="ch1">Ch 4: Synaptic Transmission</option>
+<option value="ch2">Ch 5: Neurotransmitters</option>
+<option value="ch3">Ch 6: Neuroplasticity</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-sm">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Duration Objective</label>
+<div class="grid grid-cols-4 gap-sm">
+<button class="px-xs py-sm rounded-lg border border-outline-variant bg-surface hover:bg-surface-dim text-on-surface-variant font-body-md text-body-md transition-colors duration-200 flex flex-col items-center justify-center">
+<span class="font-semibold text-on-surface">25</span>
+<span class="font-label-sm text-label-sm opacity-70">min</span>
+</button>
+<button class="px-xs py-sm rounded-lg border-2 border-primary bg-primary/5 text-primary font-body-md text-body-md transition-colors duration-200 flex flex-col items-center justify-center">
+<span class="font-semibold">45</span>
+<span class="font-label-sm text-label-sm opacity-70">min</span>
+</button>
+<button class="px-xs py-sm rounded-lg border border-outline-variant bg-surface hover:bg-surface-dim text-on-surface-variant font-body-md text-body-md transition-colors duration-200 flex flex-col items-center justify-center">
+<span class="font-semibold text-on-surface">60</span>
+<span class="font-label-sm text-label-sm opacity-70">min</span>
+</button>
+<div class="relative flex items-center border border-outline-variant rounded-lg bg-surface-container-lowest focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/10 overflow-hidden">
+<input class="w-full bg-transparent border-none text-center font-semibold text-on-surface font-body-md text-body-md p-0 focus:ring-0" placeholder="--" type="number"/>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-sm">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Cognitive Mode</label>
+<div class="flex flex-col gap-xs">
+<label class="flex items-start gap-md p-md rounded-lg border-2 border-primary bg-primary/5 cursor-pointer">
+<input checked="" class="mt-1 w-4 h-4 text-primary border-outline-variant focus:ring-primary/20" name="study_mode" type="radio"/>
+<div class="flex flex-col">
+<span class="font-h3 text-h3 text-on-surface">Deep Work</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Intense focus, minimal interruptions. Ideal for new concepts.</span>
+</div>
+</label>
+<label class="flex items-start gap-md p-md rounded-lg border border-outline-variant bg-surface-container-lowest hover:bg-surface cursor-pointer transition-colors duration-200">
+<input class="mt-1 w-4 h-4 text-primary border-outline-variant focus:ring-primary/20" name="study_mode" type="radio"/>
+<div class="flex flex-col">
+<span class="font-h3 text-h3 text-on-surface">Quick Review</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Flashcards and spaced repetition pacing.</span>
+</div>
+</label>
+</div>
+</div>
+<div class="pt-sm mt-auto">
+<button class="w-full bg-primary hover:bg-primary/90 text-on-primary font-h3 text-h3 py-4 rounded-lg flex items-center justify-center gap-2 transition-colors duration-200 shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                    Start Session
+                </button>
+</div>
+</div>
+</div>
+</body></html>

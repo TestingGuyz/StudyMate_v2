@@ -1,0 +1,29 @@
+# Environment variables
+.env
+app/.env
+
+# Node modules
+node_modules/
+app/node_modules/
+website/node_modules/
+
+# Neo4j credentials
+Neo4j-*.txt
+*.txt
+
+# Expo / React Native
+.expo/
+app/.expo/
+dist/
+app/dist/
+web-build/
+app/web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# macOS
+.DS_Store
