@@ -7,6 +7,7 @@ import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { ThemeProvider, AuthProvider, useTheme, useAuth } from '../lib/context';
 import { View, ActivityIndicator, StyleSheet } from 'react-native';
+import { ThemeProvider as NavThemeProvider, DefaultTheme, DarkTheme } from '@react-navigation/native';
 import { requestNotificationPermissions } from '../lib/notifications';
 
 function RootLayoutInner() {
@@ -26,7 +27,7 @@ function RootLayoutInner() {
   }
 
   return (
-    <>
+    <NavThemeProvider value={isDark ? DarkTheme : DefaultTheme}>
       <StatusBar style={isDark ? 'light' : 'dark'} />
       <Stack
         screenOptions={{
@@ -48,7 +49,7 @@ function RootLayoutInner() {
         <Stack.Screen name="screens/CrisisScreen" options={{ presentation: 'fullScreenModal' }} />
         <Stack.Screen name="screens/CalendarScreen" options={{ presentation: 'modal' }} />
       </Stack>
-    </>
+    </NavThemeProvider>
   );
 }
 
